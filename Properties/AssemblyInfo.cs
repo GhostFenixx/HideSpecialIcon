@@ -7,8 +7,8 @@ using HideSpecialIconGrids;
 [assembly: AssemblyConfiguration("")]
 [assembly: AssemblyCompany("SVM plugin for special slots")]
 [assembly: AssemblyProduct("HideSpecialIconGrids")]
-[assembly: AssemblyCopyright("CC BY-NC-ND © GhostFenixx 2024-2025")]
-[assembly: AssemblyTrademark("SPT 3.11.1, EFT 0.16.1.3.35392")]
+[assembly: AssemblyCopyright("CC BY-NC-ND © GhostFenixx 2024-2027")]
+[assembly: AssemblyTrademark("SPT 5.0, EFT 1.3.5.1")]
 [assembly: AssemblyCulture("")]
 
 [assembly: ComVisible(false)]
